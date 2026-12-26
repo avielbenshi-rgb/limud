@@ -1,0 +1,23 @@
+{
+  "name": "הרב יורם הקדוש",
+  "short_name": "הרב יורם",
+  "description": "אתר לימוד יומי, שיעורי תורה ומועדים",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#d4af37",
+  "dir": "rtl",
+  "lang": "he",
+  "icons": [
+    {
+      "src": "rav-yoram/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "rav-yoram/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
